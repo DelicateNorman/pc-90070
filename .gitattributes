@@ -1,0 +1,2 @@
+# This is the exact solver stdout, compared byte-for-byte (including spaces and LF).
+check_output.txt -text whitespace=-blank-at-eol

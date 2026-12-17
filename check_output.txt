@@ -1,0 +1,46 @@
+1:3 2:3 3:9 4:3 5:9 6:9 
+1:3 2:3 3:11 4:3 5:11 6:11 8:3 9:11 10:11 12:11 16:4 17:11 18:11 20:11 24:11 32:4 33:11 34:11 36:11 40:11 48:7 64:4 65:11 66:11 68:11 72:11 80:11 96:11 
+36 active patterns; 57060 root choices
+62211546 slice states, 1685942799 list visits: no mixed minimum through 31
+27 generators: 10324447 tests
+31 generators: 70796217 tests
+row 0: deferred 511562
+row 1: deferred 528887
+row 2: deferred 519226
+bad0.bin: 511562 -> 16822
+row 0 m=2 511562 -> 7727
+two0.bin mode 2: 7727 -> 5
+row 0 translated 1530466 candidates 85373305 remaining 838867
+leftplane0.bin: 838867 -> 3044
+row 0 m=4 3044 -> 1407
+parents 3044 common 791 pairs 2898220 compatible 2451 unions 133
+flats0.bin: 133 -> 0
+bad1.bin: 528887 -> 20601
+row 1 m=2 528887 -> 9440
+two1.bin mode 2: 9440 -> 27
+row 1 translated 1874355 candidates 161676015 remaining 6285345
+leftplane1.bin: 6285345 -> 45016
+row 1 m=4 45016 -> 37102
+parents 45016 common 3802 pairs 96599626 compatible 936321 unions 43917
+flats1.bin: 43917 -> 7951
+bad2.bin: 519226 -> 17230
+row 2 m=2 519226 -> 8023
+two2.bin mode 2: 8023 -> 5
+row 2 translated 1567594 candidates 90297325 remaining 962727
+leftplane2.bin: 962727 -> 3594
+row 2 m=4 3594 -> 1756
+parents 3594 common 933 pairs 7468168 compatible 3957 unions 209
+flats2.bin: 209 -> 0
+small-fiber tail: 26882 cases passed
+m4b.bin mode 4: 37102 -> 1841
+flatHard1.bin mode 5: 7951 -> 7863
+tail6b.bin mode 6: 7863 -> 296
+parents 7894 common 9343 pairs 824562 compatible 56910 unions 515
+m4a.bin mode 14: 1407 -> 0
+tail4b.bin mode 14: 1841 -> 0
+m4c.bin mode 14: 1756 -> 0
+exactly6.bin mode 16: 296 -> 0
+need8.bin mode 18: 515 -> 0
+0,2 1407 x 1756 x 91: 224832972 intersections; positive dimension 139; packed 0; max dimension 14
+1,0 2651 x 1407 x 91: 339426087 intersections; positive dimension 175972; packed 21; max dimension 21
+1,2 2651 x 1756 x 91: 423619196 intersections; positive dimension 209140; packed 666; max dimension 39
